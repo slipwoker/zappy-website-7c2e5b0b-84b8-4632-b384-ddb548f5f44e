@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+הגדילו את העסק שלכם עם אסטרטגיות שיווק דיגיטלי מתקדמות. סוכנות מובילה בשיווק ברשתות חברתיות עם ניסיון מוכח והצלחות מדידות.
+
+### שירותים
+https://example.com/services
+גלו את מגוון השירותים שלנו: ניהול רשתות חברתיות, קמפיינים ממומנים, יצירת תוכן ועוד. פתרונות שיווק שמתאימים בדיוק לצרכים שלכם.
+
+### מקרי מבחן
+https://example.com/case-studies
+קראו על הצלחות אמיתיות של עסקים שהכפילו את המכירות שלהם. מקרי מבחן מפורטים שמוכיחים איך שיווק נכון משנה את המשחק.
+
+### צור קשר
+https://example.com/contact
+מוכנים לקחת את העסק שלכם לשלב הבא? צרו קשר עכשיו לייעוץ חינם ותכירו איך אנחנו יכולים להגדיל את הנוכחות הדיגיטלית שלכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
